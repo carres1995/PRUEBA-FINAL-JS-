@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body class="d-flex">
+    
+        <div class="d-flex flex-column flex-shrink-0 p-3 bg-light" style="width: 280px; height: 100%;">
+        <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-dark text-decoration-none">
+        <svg class="bi me-2" width="40" height="32"><use xlink:href="#bootstrap"></use></svg>
+        <span class="fs-4">CRUDSAZO</span>
+        </a>
+        <hr>
+        <ul class="nav nav-pills flex-column mb-auto">
+        <li>
+            <a href="#" class="nav-link link-dark">
+            <svg class="bi me-2" width="16" height="16"><use xlink:href="#speedometer2"></use></svg>
+            My Tasks
+            </a>
+        </li>
+        <li>
+            <a href="#" class="nav-link link-dark">
+            <svg class="bi me-2" width="16" height="16"><use xlink:href="#table"></use></svg>
+            Profile
+            </a>
+        </li>
+        
+        </ul>
+    </div>
+    <main class="container mx-auto p-6 max-w-2xl">
+        <section>
+            <h1>Task Manager</h1>
+        </section>
+        <article>
+            <h4>Create Task</h4>
+            <form class="crud-form mb-3">
+                <label for="typeTask" id="typeTask form-label">Type Task</label>
+                <select name="typeTask" id="typeTask" class="form-control">
+                    <option value="ingles">English</option>
+                    <option value="development">Development</option>
+                    <option value="skills">soft skills</option>
+                </select><br>
+                <label for="name-task" class="form-label">Task name</label>
+                <input type="text" name="nameTask" class="form-control" id="name-task" placeholder="Name" ><br>
+                <label for="priority" class="form-label">Priority</label>
+                <select name="priority" class="form-control" id="priority">
+                    <option value="">choose</option>
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select><br>
+                <input type="submit" class="btn btn-primary" value="Enviar">
+            </form>
+        </article> 
+        <article>
+                
+                <table class="crud-table">
+                    <thead>
+                        <tr class="table-primary">
+                            <th class="p-2">TASK NAME</th>
+                            <th class="p-2">ASSIGNE</th>
+                            <th class="p-2">STATUS</th>
+                            <th class="p-2">PRIORITY</th>
+                            <th >DUE DATE</th>
+                            <th >ACTIONS</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </article>
+        </section>  
+        <button id="btn-logout" class="btn btn-success">Exist</button>
+        <template class="crud-template">
+            <tr>
+                        <td class="name-task">Seiya</td>
+                        <td class="assigne">Pegazo</td>
+                        <td class="status"></td>
+                        <td class="priority"></td>
+                        <td class="date"></td>
+                        <td class="d-flex ">
+                            <button class="edit btn btn-primary m-2">Change state</button>
+                            <button class="delete btn btn-danger m-2">Delete task</button>
+                        </td>
+                    </tr>
+        </template>
+    </main>
+    <script src="../js/user/user.js" type="module"></script>
+</body>
+</html>

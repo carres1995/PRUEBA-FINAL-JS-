@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "carlos",
+      "newEmail": "admin@admin.com",
+      "psw": "1234",
+      "role": "admin"
+    },
+    {
+      "id": "d9c8",
+      "name": "andres",
+      "newEmail": "andres@gmail.com",
+      "psw": "123456",
+      "role": "user"
+    },
+    {
+      "id": "9009",
+      "name": "daniela",
+      "newEmail": "daniela@gmail.com",
+      "psw": "1234",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "name": "Ingles",
+      "typeTask": "Ingles",
+      "assigne": "Daniela",
+      "status": "pending",
+      "priority": "low",
+      "date": "2026-02-02T19:47:00.000Z"
+    },
+    {
+      "id": "26e2",
+      "name": "programacion",
+      "typeTask": "Ingles",
+      "assigne": "carlos",
+      "status": "pending",
+      "priority": "medium",
+      "date": "2026-02-02T22:07:54.230Z"
+    },
+    {
+      "id": "ef80",
+      "name": "matematiacas",
+      "typeTask": "Ingles",
+      "assigne": "asdasd",
+      "status": "pending",
+      "priority": "high",
+      "date": "2026-02-02T22:09:50.814Z"
+    },
+    {
+      "id": "ba8a",
+      "name": "fisica",
+      "typeTask": "Ingles",
+      "assigne": "andres",
+      "status": "finished",
+      "priority": "medium",
+      "date": "2026-02-02T22:49:50.933Z"
+    },
+    {
+      "id": "3576",
+      "name": "programacion",
+      "typeTask": "Ingles",
+      "assigne": "daniela",
+      "status": "pending",
+      "priority": "low",
+      "date": "2026-02-02T23:28:09.142Z"
+    },
+    {
+      "id": "0b03",
+      "name": "matematiacas",
+      "assigne": "andres",
+      "status": "pending",
+      "priority": "medium",
+      "date": "2026-02-02T23:29:01.339Z"
+    },
+    {
+      "id": "aed1",
+      "name": "programacion",
+      "typeTask": "development",
+      "assigne": "andres",
+      "status": "pending",
+      "priority": "low",
+      "date": "2026-02-02T23:45:12.008Z"
+    },
+    {
+      "id": "5838",
+      "name": "programacion",
+      "typeTask": "skills",
+      "assigne": "andres",
+      "status": "pending",
+      "priority": "low",
+      "date": "2026-02-02T23:45:28.382Z"
+    },
+    {
+      "id": "600c",
+      "name": "aksndfojaksbfjds",
+      "typeTask": "development",
+      "assigne": "andres",
+      "status": "finished",
+      "priority": "medium",
+      "date": "2026-02-03T01:18:55.133Z"
+    }
+  ]
+}
